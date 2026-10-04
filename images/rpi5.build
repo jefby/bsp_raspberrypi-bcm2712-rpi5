@@ -443,7 +443,7 @@ PCI_DEBUG_MODULE=pci_debug2.so
 ################################################################################################
 ## PCIe driver and support
 ################################################################################################
-/sbin/pci-server=pci-server
+/sbin/pci-server=../prebuilt/pci-server
 
 /usr/sbin/pci-tool=pci-tool
 /usr/sbin/rsrcdb_query=rsrcdb_query
