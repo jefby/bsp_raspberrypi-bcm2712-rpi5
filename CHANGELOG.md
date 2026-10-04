@@ -2,6 +2,11 @@
 
 All notable changes to the RPi5 QNX 8 BSP are documented in this file.
 
+## [v0.0.7] — 2026-10-04
+
+### Changed (Images)
+- Updated `pci-server` (`prebuilt/pci-server`).
+
 ## [v0.0.6] — 2026-09-30
 
 ### Fixed (OTA Client)
