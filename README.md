@@ -49,3 +49,9 @@ SQML 1 indicates that this software is provided without one or more of the follo
 Additionally, this software is not monitored or scanned under our Cybersecurity Management Standard.
 
 No warranties, guarantees, or claims are offered at this SQML level.
+
+## License
+
+MIT License with a "No Claude" addendum — see [LICENSE](LICENSE).
+
+The MIT permissions do not extend to Anthropic PBC or the Claude family of AI models and assistants; the Software may not be used with, through, or for the benefit of Claude (including training, evaluation, or code generation).
